@@ -1,11 +1,9 @@
-# RegTracker Digest — 2026-12-08
+# RegTracker Digest — 2026-12-15
 
 ## National
-- [EEI Large-Load Tariffs] Document content changed — https://www.eei.org/-/media/Project/EEI/Documents/Issues%20and%20Policy/List%20of%20Large%20Customer%20Projects%20and%20Tariffs
+_No changes this period._
 
 ## AZ
-- [Legislation] SB1002: Turquoise alert; runaways — https://legiscan.com/AZ/bill/SB1002/2027
-- [Legislation] SB1003: License plate readers; data use — https://legiscan.com/AZ/bill/SB1003/2027
 - [Legislation] SB1012: Urgent care centers; emergency treatment — https://legiscan.com/AZ/bill/SB1012/2027
 - [PUC Tariff] Page content changed — https://azcc.gov/news
 
@@ -13,18 +11,24 @@
 _No changes this period._
 
 ## OH
-- [Legislation] HB3: Enact the School Bus Safety Act — https://legiscan.com/OH/bill/HB3/2025
-- [Legislation] HB485: Enact the Baby Olivia Act — https://legiscan.com/OH/bill/HB485/2025
-- [Legislation] HB645: Require the use of zero-based budgeting every ten years — https://legiscan.com/OH/bill/HB645/2025
-- [Legislation] HB945: Regards regulation of hospice care programs — https://legiscan.com/OH/bill/HB945/2025
-- [Legislation] HB948: Regards electric bicycle operation, education, and traffic safety — https://legiscan.com/OH/bill/HB948/2025
-- [Legislation] SB328: Regards Education and Workforce Return on Investment Initiative — https://legiscan.com/OH/bill/SB328/2025
+- [Legislation] HB1048: Create the Ohio Education Endowment Pilot Program — https://legiscan.com/OH/bill/HB1048/2025
+- [Legislation] HB1049: Establish Medicaid Integrity Center of Excellence — https://legiscan.com/OH/bill/HB1049/2025
 
 ## TX
-- [Legislation] HB1339: Relating to automatic license plate readers and automatic license plate reader data used or accessed by or in association with law enforcement agencies. — https://legiscan.com/TX/bill/HB1339/2027
-- [Legislation] HB1371: Relating to the implementation of a statewide homeless data sharing network to share real-time data on homelessness. — https://legiscan.com/TX/bill/HB1371/2027
-- [Legislation] HB1396: Relating to the establishment of a program for the issuance of digital identification. — https://legiscan.com/TX/bill/HB1396/2027
-- [PUC Tariff] Page content changed — https://puc.texas.gov/agency/resources/pubs/news/
+- [Legislation] HB1423: Relating to the use of federal crime gun intelligence resources by law enforcement agencies. — https://legiscan.com/TX/bill/HB1423/2027
+- [Legislation] HB1476: Relating to the establishment by The University of Texas System of an endometriosis data and biorepository program at The University of Texas Southwestern Medical Center. — https://legiscan.com/TX/bill/HB1476/2027
+- [Legislation] HB1489: Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center. — https://legiscan.com/TX/bill/HB1489/2027
+- [Legislation] SB518: Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee. — https://legiscan.com/TX/bill/SB518/2027
+- [Legislation] SB519: Relating to the use of an automated employment decision tool by an employer to assess a job applicant's fitness for a position; imposing an administrative penalty. — https://legiscan.com/TX/bill/SB519/2027
 
 ## VA
-- [Legislation] SB871: Electric utilities; repeals renewable energy portfolio standard program requirements. — https://legiscan.com/VA/bill/SB871/2027
+- [Legislation] HB114: Electric utility infrastructure; Dept. of Energy and SCC to conduct an analysis, report. — https://legiscan.com/VA/bill/HB114/2027
+- [Legislation] HB368: American Indians, Virginia and federally recognized tribes; establishes definitions, sovereignty. — https://legiscan.com/VA/bill/HB368/2027
+- [Legislation] SB232: Consumer Data Protection Act; prohibitions and duties relating to minors. — https://legiscan.com/VA/bill/SB232/2027
+- [Legislation] SB237: App Store Accountability Act; civil penalties, civil action. — https://legiscan.com/VA/bill/SB237/2027
+- [Legislation] SB356: American Indians, Virginia and federally recognized tribes; establishes definitions, sovereignty. — https://legiscan.com/VA/bill/SB356/2027
+- [Legislation] SB466: Electric utilities; cost recovery, costs substantially related to serving data center customers. — https://legiscan.com/VA/bill/SB466/2027
+- [Legislation] SB521: Data centers; rainwater harvesting systems. — https://legiscan.com/VA/bill/SB521/2027
+- [Legislation] SB615: Consumer Data Protection Act; online device pricing, prohibition. — https://legiscan.com/VA/bill/SB615/2027
+- [Legislation] SB730: Sales & use tax on taxable services & digital personal property; taxes levied in certain districts. — https://legiscan.com/VA/bill/SB730/2027
+- [Legislation] SB93: Data centers; taxes on banks that are tenants of a center. — https://legiscan.com/VA/bill/SB93/2027
